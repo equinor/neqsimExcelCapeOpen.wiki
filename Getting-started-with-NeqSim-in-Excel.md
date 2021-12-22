@@ -25,4 +25,6 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 
 **Step 6** Now the fluid package is ready for use.
 
-![](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimExcel.JPG)
+![NeqSim Main Menu](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimExcel.JPG)
+
+![Create Fluid Sheet](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimFluid.JPG)
