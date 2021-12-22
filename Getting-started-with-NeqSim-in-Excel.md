@@ -27,4 +27,4 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 
 ![NeqSim Main Menu](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimExcel.JPG)
 
-[Create Fluid Sheet](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimFluid.JPG)
+![Create Fluid Sheet](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimFluid.JPG)
