@@ -19,7 +19,7 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 
 **Step 3** Open UniSim and open a new or existing UniSim case. Open the Simulation Basis Manager and click "Add" on the "Fluid Pkgs" tab. In the "Property Package Selection" list, click "CAPE-OPEN 1.1". A new window will appear.
 
-**Step 4** Pick your fluid from the drop-down list called ""NeqSim Thermo local". Then click "OK"
+**Step 4** Pick your fluid from the drop-down list called "NeqSim Thermo local". Then click "OK"
 
 **Step 5** In the list below "Model Phase" in the Fluid Package window, choose eThermoFlash for both vapor and liquid.
 
