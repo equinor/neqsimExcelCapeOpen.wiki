@@ -24,3 +24,5 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 **Step 5** In the list below "Model Phase" in the Fluid Package window, choose eThermoFlash for both vapor and liquid.
 
 **Step 6** Now the fluid package is ready for use.
+
+![](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimExcel.JPG)
