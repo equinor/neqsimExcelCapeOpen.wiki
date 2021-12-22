@@ -1,4 +1,6 @@
 # Getting started
+## Installation
+See [installation instructions for NeqSim Excel](https://github.com/equinor/neqsim.NET)
 
 ## Create a fluid in NeqSim Excel
 
