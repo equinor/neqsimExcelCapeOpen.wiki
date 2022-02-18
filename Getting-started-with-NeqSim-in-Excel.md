@@ -30,3 +30,10 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 ![NeqSim Main Menu](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimExcel.JPG)
 
 ![Create Fluid Sheet](https://github.com/equinor/neqsim.NET/blob/master/icons/NeqSimFluid.JPG)
+
+
+== Troubleshooting ==
+
+'''Can not see the Cape Open fluid created in NeqSim Excel'''
+
+In this case NeqSim did not register correctly during installation. You will have to run the NeqSimRegistration.exe file in the NeqSim installation directory (C:\Program Files (x86)\Equinor\NeqSimv201). You will need Windows Elevated Installer (available in AccessIT) to run the file.
