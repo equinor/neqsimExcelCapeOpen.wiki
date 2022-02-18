@@ -16,7 +16,7 @@ Go to the "TPflash" tab. Set the temperature and pressure you want to perform th
 ##  How to use NeqSim in UniSim/HYSYS
 **Step 1** Note that when creating a fluid for use with Cape-Open, the composition of the fluid does not matter. All components with a mole fraction set to a non-zero value will be stored in the fluid package, and the exact composition can be changed from UniSim.
 
-**Step 2** Go to the Startup tab. Select the Import/Export checkbox. A set of new tabs will appear. Go to the "Cape Open" tab. 
+**Step 2** Go to the Startup tab. Select the Import/Export checkbox. A set of new tabs will appear. Go to the "Save Fluid" tab. 
 Provide a fluid name in the description field under "Save to local file". Then, click "Save" to save the fluid.
 
 **Step 3** Open UniSim and open a new or existing UniSim case. Open the Simulation Basis Manager and click "Add" on the "Fluid Pkgs" tab. In the "Property Package Selection" list, click "CAPE-OPEN 1.1". A new window will appear.
