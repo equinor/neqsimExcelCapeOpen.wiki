@@ -36,7 +36,7 @@ Provide a fluid name in the description field under "Save to local file". Then, 
 
 Error 1: Can not see the Cape Open fluid created in NeqSim Excel
 
-In this case NeqSim did not register correctly during installation. You will have to run the NeqSimRegistration.exe file in the NeqSim installation directory (C:\Program Files (x86)\Equinor\NeqSimv..).
+In this case NeqSim did not register correctly during installation. You will have to run the NeqSimRegistration.exe file in the NeqSim installation directory (C:\Program Files (x86)\Equinor\NeqSim/..).
 
 Error 2: Error when opening a fluid package
 
